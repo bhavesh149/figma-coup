@@ -3,7 +3,6 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import Image from 'next/image';
 
 export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -25,13 +24,9 @@ export default function Navbar() {
       >
         <div className="flex items-center gap-1">
           <div className="relative w-7 h-7 flex items-center justify-center">
-            <Image
-              src="/assets/icon.png"
-              alt="Coup Logo"
-              width={20}
-              height={20}
-              className="object-contain"
-            />
+            <svg width="26" height="34" viewBox="0 0 26 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 0C19.4624 0 24.8224 4.71567 25.8291 10.8936H15.415V27.8936H26V34H0V13C1.28854e-07 5.82034 5.82035 6.33943e-05 13 0Z" fill="#1D2026"/>
+            </svg>
           </div>
           <span className="text-[#1D2026] font-extrabold text-[24px] tracking-tight">coup.</span>
         </div>
